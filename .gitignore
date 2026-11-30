@@ -1,0 +1,38 @@
+
+---
+
+# .gitignore (пример, который стоит добавить в репозиторий)
+
+```gitignore
+# Python
+__pycache__/
+*.py[cod]
+*.egg-info/
+.venv/
+venv/
+env/
+.pytest_cache/
+.mypy_cache/
+.coverage
+htmlcov/
+
+# PHP / JS
+/vendor/
+node_modules/
+npm-debug.log*
+yarn-error.log*
+.env
+.env.local
+
+# IDE / OS
+.idea/
+.vscode/
+*.swp
+.DS_Store
+Thumbs.db
+
+# Логи и временные файлы
+*.log
+tmp/
+dist/
+build/
